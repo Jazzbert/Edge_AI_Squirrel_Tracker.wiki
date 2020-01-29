@@ -32,4 +32,8 @@ My base working environment for development is on Windows 10 running Windows Sub
 * Anaconda 4.8.1
 * OpenVINO 2019.3.376
 * Python 2.7.16 & 3.6.9
+* Linux Desktop Environment for graphic elements ([see website for instructions](https://www.makeuseof.com/tag/linux-desktop-windows-subsystem/))
+  * [VcXsrv Windows X Server utility 1.20.6](https://sourceforge.net/projects/vcxsrv/files/latest/download") - Windows X-Server
+  * lxde current repository build - Linux XDE - NOTE:  This is probably not necessary, and I will likely remove it later.  The key for functionality is the X-Server and the command to connect to that server from the bash shell.
+
 
