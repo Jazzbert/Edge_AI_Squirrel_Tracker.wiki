@@ -35,5 +35,10 @@ My base working environment for development is on Windows 10 running Windows Sub
 * Linux Desktop Environment for graphic elements ([see website for instructions](https://www.makeuseof.com/tag/linux-desktop-windows-subsystem/))
   * [VcXsrv Windows X Server utility 1.20.6](https://sourceforge.net/projects/vcxsrv/files/latest/download") - Windows X-Server
   * lxde current repository build - Linux XDE - NOTE:  This is probably not necessary, and I will likely remove it later.  The key for functionality is the X-Server and the command to connect to that server from the bash shell.
+* Within conda "OpenVINO" environment:
+  * pip as conda install
+  * jupyter (via pip for this and the rest unless otherwise specified)
+  * numpy
+
 
 
