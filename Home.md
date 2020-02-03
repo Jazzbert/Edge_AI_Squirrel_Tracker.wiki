@@ -31,14 +31,20 @@
 My base working environment for development is on Windows 10 running Windows Subsystem for Linux (WSL) running Ubuntu 18.04LTS.  I'm using Anaconda to create a package management environment and for the use of Jupyter notebook.  The specifics of the environment libraries are listed below:
 * Anaconda 4.8.1
 * OpenVINO 2019.3.376
-* Python 2.7.16 & 3.6.9
 * Linux Desktop Environment for graphic elements ([see website for instructions](https://www.makeuseof.com/tag/linux-desktop-windows-subsystem/))
   * [VcXsrv Windows X Server utility 1.20.6](https://sourceforge.net/projects/vcxsrv/files/latest/download") - Windows X-Server
   * lxde current repository build - Linux XDE - NOTE:  This is probably not necessary, and I will likely remove it later.  The key for functionality is the X-Server and the command to connect to that server from the bash shell.
 * Within conda "OpenVINO" environment:
-  * pip as conda install
-  * jupyter (via pip for this and the rest unless otherwise specified)
-  * numpy
+  * _NOTE_: Except for 'pip' all installs were done using pip
+  * _ALSO NOTE_: Version numbers in _bold_ are _downgraded_ versions as required by OpenVINO build, otherwise current version is listed as of approximately 1 Feb 2020
+  * pip 20.0.2 as conda install
+  * Python _3.6_
+  * jupyter (core: 4.6.1, notebook: 6.0.3)
+  * numpy 1.18.1
+  * networkx 2.4
+  * tensorflow _2.0.0_
+  * setuptools 45.1.0
+
 
 
 
