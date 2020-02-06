@@ -28,23 +28,21 @@
 * LiPo Battery
 
 ## Dev environment setup
-My base working environment for development is on Windows 10 running Windows Subsystem for Linux (WSL) running Ubuntu 18.04LTS.  I'm using Anaconda to create a package management environment and for the use of Jupyter notebook.  The specifics of the environment libraries are listed below:
-* Anaconda 4.8.1
-* OpenVINO 2019.3.376
-* Linux Desktop Environment for graphic elements ([see website for instructions](https://www.makeuseof.com/tag/linux-desktop-windows-subsystem/))
-  * [VcXsrv Windows X Server utility 1.20.6](https://sourceforge.net/projects/vcxsrv/files/latest/download") - Windows X-Server
-  * lxde current repository build - Linux XDE - NOTE:  This is probably not necessary, and I will likely remove it later.  The key for functionality is the X-Server and the command to connect to that server from the bash shell.
-* Within conda "OpenVINO" environment:
-  * __NOTE__: Except for 'pip' all installs were done using pip
-  * __ALSO NOTE__: Version numbers in __bold__ are __downgraded__ versions as required by OpenVINO build, otherwise current version is listed as of approximately 1 Feb 2020
-  * pip 20.0.2 as conda install
-  * Python __3.6__
+NOTE:  As of 5 Feb 2020, I scrapped Anaconda as I was having issues getting model optimizer running.  It probably wasn't Anaconda, but to model off of Udacity, going with virtualenv.
+
+My base working environment for development is on Windows 10 running Windows Subsystem for Linux (WSL) running Ubuntu 18.04LTS.  I'm using vritualenv to create a package management environment.  The specifics of the environment libraries and components are listed below (version listed is default as of 5 Feb 2020 unless in __bold__):
+* Linux Desktop Environment for graphic elements - just environment variables, not fool LXDE ([see website for instructions](https://www.makeuseof.com/tag/linux-desktop-windows-subsystem/))
+* [VcXsrv Windows X Server utility 1.20.6](https://sourceforge.net/projects/vcxsrv/files/latest/download") - Windows X-Server
+* OpenVino 2020.1.023
+* python3 3.6.9
+* pip3 9.0.1
+* virtualenv 16.7.9 installed via pip3
+* The following installed in virtualenv shell
   * jupyter (core: 4.6.1, notebook: 6.0.3)
   * numpy 1.18.1
   * networkx 2.4
   * tensorflow __2.0.0__
   * setuptools 45.1.0
-
 
 
 
